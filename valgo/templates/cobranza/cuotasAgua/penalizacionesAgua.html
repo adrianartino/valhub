@@ -1,0 +1,133 @@
+{% extends 'menu/menu.html' %}
+
+{% block tittle %}
+    <title>Configurar Penalizaciones - Hogares Valgo</title>
+{% endblock %}
+
+{% block content %}
+    <div class="nk-block-head nk-block-head-sm animate__animated animate__fadeInDown">
+        <div class="nk-block-between">
+            <div class="nk-block-head-content">
+                <h3 class="nk-block-title page-title">Configurar Penalizaciones</h3>
+                <div class="nk-block-des text-soft">
+                    <p>Administra las fechas de corte y penalizaciones para los clientes morosos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="nk-block nk-block-lg">
+        <div class="nk-block-head">
+            <div class="nk-block-head-content">
+                <h4 class="title nk-block-title">Fecha de corte y penalizaciones</h4>
+                <div class="nk-block-des">
+                    <p>En la fecha de corte debes elegir los días que tiene para pagar el colono su cuota de Mantenimiento y el día en el que empieza a correr ese tiepo de corte. Una vez pasada la fecha de corte, elige que tipo de penalización se aplicará</p>
+                </div>
+            </div>
+        </div>
+        <div class="card card-preview">
+             <div class="card-inner">
+                <div class="preview-block">
+                    <span class="preview-title-lg overline-title">Fraccionamiento</span>
+                    <div class="row gy-4">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label class="form-label">Fraccionamiento a configurar:</label>
+                                <div class="form-control-wrap">
+                                    <select class="form-select form-control form-control-lg">
+                                        <option value="default_option">Rioja</option>
+                                        <option value="option_select_name">Toscana</option>
+                                        <option value="option_select_name">Almeras</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <br>
+                    <span class="preview-title-lg overline-title">Elegir fechas de corte</span>
+                    <div class="row gy-4">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label class="form-label" for="default-01">Día inicio de corte:</label>
+                                <div class="form-control-wrap">
+                                    <input type="text" class="form-control" id="default-01" placeholder="Ingresa el día de inicio de corte" value="1">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label class="form-label" for="default-01">Día fin de corte:</label>
+                                <div class="form-control-wrap">
+                                    <input type="text" class="form-control" id="default-01" placeholder="Ingresa el día de fin de corte" value="10">
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <br>
+                    <span class="preview-title-lg overline-title">Penalizaciones</span>
+                    <div class="row gy-4">
+                        <div class="col-sm-4">
+                            <div class="form-group">
+                                <label class="form-label" for="default-01">Cantidad $ multa por día de atraso:</label>
+                                <div class="form-control-wrap">
+                                    <input type="text" class="form-control" id="default-01" placeholder="Ingresa la cantidad de multa por día de atraso" value="$200.00">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-8">
+                            <p><strong>Nota:</strong> La multa se aplicará a partir del día siguiente al fin de corte, es decir, a partir del día 11 de cada mes. Puede aplicar automatización para que, por ejemplo, a loas 5 días de atraso ya cada dia aumente 20 pesos y asi susecivamente hasta terminar el mes o programar otro tipo de penalizacion.</p>
+                        </div>
+                    </div>
+                    <br>
+                    <span class="preview-title-lg overline-title">Avisos</span>
+                    <div class="row gy-4">
+                        <div class="col-sm-4">
+                            <div class="custom-control custom-checkbox">
+                                <input type="checkbox" class="custom-control-input" id="customCheck1">
+                                <label class="custom-control-label" for="customCheck1">Aviso por correo electrónico para pago?</label>
+                            </div>
+                        </div>
+                        <div class="col-sm-4">
+                            <div class="form-group">
+                                <label class="form-label" for="default-01">Día aviso correo electrónico de pago a cada colono:</label>
+                                <div class="form-control-wrap">
+                                    <input type="text" class="form-control" id="default-01" placeholder="Ingresa el día de aviso" value="25">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row gy-4">
+                        <div class="col-sm-4">
+                            <div class="custom-control custom-checkbox">
+                                <input type="checkbox" class="custom-control-input" id="customCheck2">
+                                <label class="custom-control-label" for="customCheck2">Aviso por pago vencido</label>
+                            </div>
+                        </div>
+                        <div class="col-sm-4">
+                            <div class="form-group">
+                                <label class="form-label" for="default-01">Días despúes de fecha de fin de corte para aviso de pago pendiente</label>
+                                <div class="form-control-wrap">
+                                    <input type="text" class="form-control" id="default-01" placeholder="Ingresa el día de aviso" value="2">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4">
+                            <div class="form-group">
+                                <label class="form-label" for="default-01">Repetir aviso de pago pendiente cada "x" días:</label>
+                                <div class="form-control-wrap">
+                                    <input type="text" class="form-control" id="default-01" placeholder="Ingresa el día de aviso" value="4">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <a href="#" class="btn btn-primary">Guardar</a>
+            </div>
+            
+            
+        </div><!-- .card-preview -->
+       
+    </div><!-- .nk-block -->
+{% endblock %}

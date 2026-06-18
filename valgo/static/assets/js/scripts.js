@@ -407,7 +407,7 @@
       bodyTag: ".nk-wizard-content",
       labels: {
         finish: "Submit",
-        next: "Next",
+        next: "Sig",
         previous: "Prev",
         loading: "Loading ..."
       },
@@ -457,15 +457,15 @@
           dom: dom,
           language: {
             search: "",
-            searchPlaceholder: "Type in to Search",
-            lengthMenu: "<span class='d-none d-sm-inline-block'>Show</span><div class='form-control-select'> _MENU_ </div>",
+            searchPlaceholder: "Ingresa búsqueda",
+            lengthMenu: "<span class='d-none d-sm-inline-block'>Mostrar</span><div class='form-control-select'> _MENU_ </div>",
             info: "_START_ -_END_ of _TOTAL_",
             infoEmpty: "No records found",
             infoFiltered: "( Total _MAX_  )",
             paginate: {
               "first": "First",
               "last": "Last",
-              "next": "Next",
+              "next": "Sig",
               "previous": "Prev"
             }
           }

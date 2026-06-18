@@ -35,6 +35,7 @@ urlpatterns = [
     
     # COLONOS ---------------------------------------------
     path("verColonos/", viewsColonos.verColonos, name="verColonos"),
+    path("verDetalleColono/", viewsColonos.verDetalleColono, name="verDetalleColono"),
     
     # COBRANZA --------------------------------------------
     

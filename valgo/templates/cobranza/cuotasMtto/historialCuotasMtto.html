@@ -1,7 +1,7 @@
 {% extends 'menu/menu.html' %}
 
 {% block tittle %}
-    <title>Historial de Cuotas de Mantenimiento - Hogares Valgo</title>
+    <title>Historial de Cuotas - Hogares Valgo</title>
 {% endblock %}
 
 {% block content %}
@@ -48,11 +48,11 @@
                         </div>
                         <div class="nk-wg5">
                             <div class="nk-wg5-title">
-                                <h6 class="title overline-title text-base">Total clientes</h6>
+                                <h6 class="title overline-title text-base">Total colonos</h6>
                             </div>
                             <div class="nk-wg5-text">
                                 <div class="amount">145</div>
-                                <span class="sub-text">Clientes con cuota registrada</span>
+                                <span class="sub-text">Colonos con cuota registrada</span>
                             </div>
                         </div>
                     </div>
@@ -155,7 +155,7 @@
             </div>
             <div class="col-md-2">
                 <select class="form-select form-select-sm">
-                    <option>Anio</option>
+                    <option>Año</option>
                     <option>2026</option>
                     <option>2025</option>
                     <option>2024</option>
@@ -169,123 +169,112 @@
                     <option>Vencido</option>
                 </select>
             </div>
-            <div class="col-md-3">
-                <div class="form-control-wrap">
-                    <div class="form-icon form-icon-left">
-                        <em class="icon ni ni-search"></em>
-                    </div>
-                    <input type="text" class="form-control form-control-sm" placeholder="Buscar cliente">
-                </div>
-            </div>
+            
         </div>
-
-        <div class="card card-bordered card-stretch">
-            <div class="card-inner p-0">
-                <table class="datatable-init nowrap nk-tb-list nk-tb-ulist" data-auto-responsive="false">
-                        <thead>
-                            <tr class="nk-tb-item nk-tb-head">
-                                <th class="nk-tb-col"><span class="sub-text">Cliente</span></th>
-                                <th class="nk-tb-col tb-col-md"><span class="sub-text">Fracc.</span></th>
-                                <th class="nk-tb-col tb-col-sm"><span class="sub-text">Mes</span></th>
-                                <th class="nk-tb-col tb-col-md"><span class="sub-text">Monto base</span></th>
-                                <th class="nk-tb-col tb-col-md"><span class="sub-text">Penaliz.</span></th>
-                                <th class="nk-tb-col tb-col-md"><span class="sub-text">Total</span></th>
-                                <th class="nk-tb-col tb-col-md"><span class="sub-text">Estatus</span></th>
-                                <th class="nk-tb-col nk-tb-col-tools text-right"></th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr class="nk-tb-item">
-                                <td class="nk-tb-col">
-                                    <div class="user-card">
-                                        <div class="user-avatar bg-danger-dim text-danger d-none d-sm-flex"><span>MG</span></div>
-                                        <div class="user-info">
-                                            <span class="tb-lead">Marcos Guerrero</span>
-                                            <span>Lote 18, Manzana 4</span>
-                                        </div>
-                                    </div>
-                                </td>
-                                <td class="nk-tb-col tb-col-md"><span>Almeras</span></td>
-                                <td class="nk-tb-col tb-col-sm"><span>Jun</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$2,500</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount text-danger">$200</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$2,700</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="badge badge-dot badge-danger">Vencido</span></td>
-                                <td class="nk-tb-col nk-tb-col-tools">
-                                    <ul class="nk-tb-actions gx-1">
-                                        <li><a href="#" class="btn btn-trigger btn-icon" data-toggle="tooltip" title="Ver detalle"><em class="icon ni ni-eye"></em></a></li>
-                                    </ul>
-                                </td>
-                            </tr>
-                            <tr class="nk-tb-item">
-                                <td class="nk-tb-col">
-                                    <div class="user-card">
-                                        <div class="user-avatar bg-success-dim text-success d-none d-sm-flex"><span>OA</span></div>
-                                        <div class="user-info">
-                                            <span class="tb-lead">Omar Alvarez</span>
-                                            <span>Lote 07, Manzana 1</span>
-                                        </div>
-                                    </div>
-                                </td>
-                                <td class="nk-tb-col tb-col-md"><span>Toscana</span></td>
-                                <td class="nk-tb-col tb-col-sm"><span>Jun</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$1,070</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$0</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$1,070</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="badge badge-dot badge-success">Pagado</span></td>
-                                <td class="nk-tb-col nk-tb-col-tools">
-                                    <ul class="nk-tb-actions gx-1">
-                                        <li><a href="#" class="btn btn-trigger btn-icon" data-toggle="tooltip" title="Ver detalle"><em class="icon ni ni-eye"></em></a></li>
-                                    </ul>
-                                </td>
-                            </tr>
-                            <tr class="nk-tb-item">
-                                <td class="nk-tb-col">
-                                    <div class="user-card">
-                                        <div class="user-avatar bg-warning-dim text-warning d-none d-sm-flex"><span>LC</span></div>
-                                        <div class="user-info">
-                                            <span class="tb-lead">Laura Castillo</span>
-                                            <span>Lote 22, Manzana 3</span>
-                                        </div>
-                                    </div>
-                                </td>
-                                <td class="nk-tb-col tb-col-md"><span>Rioja</span></td>
-                                <td class="nk-tb-col tb-col-sm"><span>Jun</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$1,850</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$0</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$1,850</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="badge badge-dot badge-warning">Pendiente</span></td>
-                                <td class="nk-tb-col nk-tb-col-tools">
-                                    <ul class="nk-tb-actions gx-1">
-                                        <li><a href="#" class="btn btn-trigger btn-icon" data-toggle="tooltip" title="Ver detalle"><em class="icon ni ni-eye"></em></a></li>
-                                    </ul>
-                                </td>
-                            </tr>
-                            <tr class="nk-tb-item">
-                                <td class="nk-tb-col">
-                                    <div class="user-card">
-                                        <div class="user-avatar bg-success-dim text-success d-none d-sm-flex"><span>PR</span></div>
-                                        <div class="user-info">
-                                            <span class="tb-lead">Paola Rios</span>
-                                            <span>Lote 11, Manzana 2</span>
-                                        </div>
-                                    </div>
-                                </td>
-                                <td class="nk-tb-col tb-col-md"><span>Almeras</span></td>
-                                <td class="nk-tb-col tb-col-sm"><span>May</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$2,300</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$0</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="tb-amount">$2,300</span></td>
-                                <td class="nk-tb-col tb-col-md"><span class="badge badge-dot badge-success">Pagado</span></td>
-                                <td class="nk-tb-col nk-tb-col-tools">
-                                    <ul class="nk-tb-actions gx-1">
-                                        <li><a href="#" class="btn btn-trigger btn-icon" data-toggle="tooltip" title="Ver detalle"><em class="icon ni ni-eye"></em></a></li>
-                                    </ul>
-                                </td>
-                            </tr>
-                        </tbody>
-                </table>
-            </div>
-        </div>
+        <br>
+        <table class="datatable-init nowrap nk-tb-list nk-tb-ulist" data-auto-responsive="false">
+            <thead>
+                <tr class="nk-tb-item nk-tb-head">
+                    <th class="nk-tb-col"><span class="sub-text">Cliente</span></th>
+                    <th class="nk-tb-col tb-col-md"><span class="sub-text">Fracc.</span></th>
+                    <th class="nk-tb-col tb-col-sm"><span class="sub-text">Mes</span></th>
+                    <th class="nk-tb-col tb-col-md"><span class="sub-text">Monto base</span></th>
+                    <th class="nk-tb-col tb-col-md"><span class="sub-text">Penaliz.</span></th>
+                    <th class="nk-tb-col tb-col-md"><span class="sub-text">Total</span></th>
+                    <th class="nk-tb-col tb-col-md"><span class="sub-text">Estatus</span></th>
+                    <th class="nk-tb-col nk-tb-col-tools text-right"></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="nk-tb-item">
+                    <td class="nk-tb-col">
+                        <div class="user-card">
+                            <div class="user-avatar bg-danger-dim text-danger d-none d-sm-flex"><span>MG</span></div>
+                            <div class="user-info">
+                                <span class="tb-lead">Marcos Guerrero</span>
+                                <span>Lote 18, Manzana 4</span>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="nk-tb-col tb-col-md"><span>Almeras</span></td>
+                    <td class="nk-tb-col tb-col-sm"><span>Jun</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$2,500</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount text-danger">$200</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$2,700</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="badge badge-dot badge-danger">Vencido</span></td>
+                    <td class="nk-tb-col nk-tb-col-tools">
+                        <ul class="nk-tb-actions gx-1">
+                            <li><a href="#" class="btn btn-trigger btn-icon" data-toggle="tooltip" title="Ver detalle"><em class="icon ni ni-eye"></em></a></li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr class="nk-tb-item">
+                    <td class="nk-tb-col">
+                        <div class="user-card">
+                            <div class="user-avatar bg-success-dim text-success d-none d-sm-flex"><span>OA</span></div>
+                            <div class="user-info">
+                                <span class="tb-lead">Omar Alvarez</span>
+                                <span>Lote 07, Manzana 1</span>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="nk-tb-col tb-col-md"><span>Toscana</span></td>
+                    <td class="nk-tb-col tb-col-sm"><span>Jun</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$1,070</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$0</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$1,070</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="badge badge-dot badge-success">Pagado</span></td>
+                    <td class="nk-tb-col nk-tb-col-tools">
+                        <ul class="nk-tb-actions gx-1">
+                            <li><a href="#" class="btn btn-trigger btn-icon" data-toggle="tooltip" title="Ver detalle"><em class="icon ni ni-eye"></em></a></li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr class="nk-tb-item">
+                    <td class="nk-tb-col">
+                        <div class="user-card">
+                            <div class="user-avatar bg-warning-dim text-warning d-none d-sm-flex"><span>LC</span></div>
+                            <div class="user-info">
+                                <span class="tb-lead">Laura Castillo</span>
+                                <span>Lote 22, Manzana 3</span>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="nk-tb-col tb-col-md"><span>Rioja</span></td>
+                    <td class="nk-tb-col tb-col-sm"><span>Jun</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$1,850</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$0</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$1,850</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="badge badge-dot badge-warning">Pendiente</span></td>
+                    <td class="nk-tb-col nk-tb-col-tools">
+                        <ul class="nk-tb-actions gx-1">
+                            <li><a href="#" class="btn btn-trigger btn-icon" data-toggle="tooltip" title="Ver detalle"><em class="icon ni ni-eye"></em></a></li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr class="nk-tb-item">
+                    <td class="nk-tb-col">
+                        <div class="user-card">
+                            <div class="user-avatar bg-success-dim text-success d-none d-sm-flex"><span>PR</span></div>
+                            <div class="user-info">
+                                <span class="tb-lead">Paola Rios</span>
+                                <span>Lote 11, Manzana 2</span>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="nk-tb-col tb-col-md"><span>Almeras</span></td>
+                    <td class="nk-tb-col tb-col-sm"><span>May</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$2,300</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$0</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="tb-amount">$2,300</span></td>
+                    <td class="nk-tb-col tb-col-md"><span class="badge badge-dot badge-success">Pagado</span></td>
+                    <td class="nk-tb-col nk-tb-col-tools">
+                        <ul class="nk-tb-actions gx-1">
+                            <li><a href="#" class="btn btn-trigger btn-icon" data-toggle="tooltip" title="Ver detalle"><em class="icon ni ni-eye"></em></a></li>
+                        </ul>
+                    </td>
+                </tr>
+            </tbody>
+    </table>
     </div>
 {% endblock %}

@@ -1,0 +1,149 @@
+{% extends 'menu/menu.html' %}
+
+{% block tittle %}
+
+    <title>Colono - Hogares Valgo</title>
+{% endblock %}
+
+{% block content %}
+    <div class="nk-block-head nk-block-head-sm">
+        <div class="nk-block-between g-3">
+            <div class="nk-block-head-content">
+                <h3 class="nk-block-title page-title">Users / <strong class="text-primary small">Rafael Bernal</strong></h3>
+                <div class="nk-block-des text-soft">
+                    <ul class="list-inline">
+                        <li>ID Usuario: <span class="text-base">USR-001</span></li>
+                        <li>Último Login: <span class="text-base">15 Feb, 2019 01:02 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div><!-- .nk-block-head -->
+    <div class="nk-block">
+        <div class="card card-bordered">
+            <div class="card-aside-wrap">
+                <div class="card-content">
+                    <ul class="nav nav-tabs nav-tabs-mb-icon nav-tabs-card">
+                        <li class="nav-item">
+                            <a class="nav-link active" data-toggle="tab" href="#tabInfoPersonal"><em class="icon ni ni-user-circle"></em><span>Personal</span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#tabVivienda"><em class="icon ni ni-home"></em><span>Vivienda</span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#tabCuotasMantenimiento"><em class="icon ni ni-setting-alt"></em><span>Cuotas de Mtto</span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#tabCuotasAgua"><em class="icon ni ni-coin-alt"></em><span>Cuotas de Agua</span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#tabLogColono"><em class="icon ni ni-tags"></em><span>Log de Colono</span></a>
+                        </li>
+                    </ul><!-- .nav-tabs -->
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="tabInfoPersonal">
+                            <div class="card-inner">
+                                <div class="nk-block">
+                                    <div class="nk-block-head">
+                                        <h5 class="title">Información Personal</h5>
+                                    </div><!-- .nk-block-head -->
+                                    <div class="profile-ud-list">
+                                        <div class="profile-ud-item">
+                                            <div class="profile-ud wider">
+                                                <span class="profile-ud-label">Título</span>
+                                                <span class="profile-ud-value">Sr.</span>
+                                            </div>
+                                        </div>
+                                        <div class="profile-ud-item">
+                                            <div class="profile-ud wider">
+                                                <span class="profile-ud-label">Nombre Completo</span>
+                                                <span class="profile-ud-value">Rafael Bernal García</span>
+                                            </div>
+                                        </div>
+                                        <div class="profile-ud-item">
+                                            <div class="profile-ud wider">
+                                                <span class="profile-ud-label">Fecha de Nacimiento</span>
+                                                <span class="profile-ud-value">10 de Agosto del 1980</span>
+                                            </div>
+                                        </div>
+                                        <div class="profile-ud-item">
+                                            <div class="profile-ud wider">
+                                                <span class="profile-ud-label">Apellidos</span>
+                                                <span class="profile-ud-value">Bernal García</span>
+                                            </div>
+                                        </div>
+                                        <div class="profile-ud-item">
+                                            <div class="profile-ud wider">
+                                                <span class="profile-ud-label">Número de teléfono</span>
+                                                <span class="profile-ud-value">+52 1 55 1234 5678</span>
+                                            </div>
+                                        </div>
+                                        <div class="profile-ud-item">
+                                            <div class="profile-ud wider">
+                                                <span class="profile-ud-label">Dirección de Email</span>
+                                                <span class="profile-ud-value">garcia@gmail.com</span>
+                                            </div>
+                                        </div>
+                                    </div><!-- .profile-ud-list -->
+                                </div><!-- .nk-block -->
+                                <div class="nk-block">
+                                    <div class="nk-block-head nk-block-head-line">
+                                        <h6 class="title overline-title text-base">Información adicional</h6>
+                                    </div><!-- .nk-block-head -->
+                                    <div class="profile-ud-list">
+                                        <div class="profile-ud-item">
+                                            <div class="profile-ud wider">
+                                                <span class="profile-ud-label">Fecha de registro</span>
+                                                <span class="profile-ud-value">08-16-2018 09:04PM</span>
+                                            </div>
+                                        </div>
+                                        <div class="profile-ud-item">
+                                            <div class="profile-ud wider">
+                                                <span class="profile-ud-label">Método de registro</span>
+                                                <span class="profile-ud-value">Alta masiva</span>
+                                            </div>
+                                        </div>
+                                    </div><!-- .profile-ud-list -->
+                                </div><!-- .nk-block -->
+                                <div class="nk-divider divider md"></div>
+                                <div class="nk-block">
+                                    <div class="nk-block-head nk-block-head-sm nk-block-between">
+                                        <h5 class="title">Notas de colono</h5>
+                                        <a href="#" class="link link-sm">+ Agregar Nota</a>
+                                    </div><!-- .nk-block-head -->
+                                    <div class="bq-note">
+                                        <div class="bq-note-item">
+                                            <div class="bq-note-text">
+                                                <p>Aproin at metus et dolor tincidunt feugiat eu id quam. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Aenean sollicitudin non nunc vel pharetra. </p>
+                                            </div>
+                                            <div class="bq-note-meta">
+                                                <span class="bq-note-added">Agregada el <span class="date">18 de Noviembre del 2019</span> a las <span class="time">5:34 PM</span></span>
+                                                <span class="bq-note-sep sep">|</span>
+                                                <span class="bq-note-by">Por: <span>Administrador</span></span>
+                                                <a href="#" class="link link-sm link-danger">Eliminar Note</a>
+                                            </div>
+                                        </div><!-- .bq-note-item -->
+                                        
+                                    </div><!-- .bq-note -->
+                                </div><!-- .nk-block -->
+                            </div><!-- .card-inner -->
+                        </div>
+                        <div class="tab-pane" id="tabVivienda">
+                            <p>content2</p>
+                        </div>
+                        <div class="tab-pane" id="tabCuotasMantenimiento">
+                            <p>content3</p>
+                        </div>
+                        <div class="tab-pane" id="tabCuotasAgua">
+                            <p>content4</p>
+                        </div>
+                        <div class="tab-pane" id="tabLogColono">
+                            <p>content5</p>
+                        </div>
+                    </div>
+                    
+                </div><!-- .card-content -->
+            </div><!-- .card-aside-wrap -->
+        </div><!-- .card -->
+    </div><!-- .nk-block -->
+{% endblock %}
